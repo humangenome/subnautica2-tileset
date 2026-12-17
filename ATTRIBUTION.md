@@ -8,4 +8,4 @@ Subnautica 2 map tileset mirrored from **joric/subnautica2_tileset** by
 - Map repo:        https://github.com/joric/subnautica
 
 Mirrored to serve the Beacon (Subnautica 2 multiplayer) live web map. Full
-credit for the 16-gigapixel tileset capture + UE5/UE4SS tooling goes to joric.
+credit for the tileset capture + UE5/UE4SS tooling goes to joric.
